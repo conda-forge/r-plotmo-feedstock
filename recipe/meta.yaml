@@ -3,7 +3,7 @@
 
 package:
   name: r-plotmo
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: c5ffd8b2a5e2156ab4182ae1f8501850eb60b72aba1cb5ca185e6661854e86cf
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
